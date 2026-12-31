@@ -1,0 +1,6 @@
+{
+ "post_id": 4369092,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 6, \"technical_execution\": 6, \"writing_quality\": 7, \"partner_tech_use\": 1, \"comment\": \"Nine green Monad tests hid a .find() parser bug, with zero Sentry tech in sight!\", \"power_up\": \"Strict Uniqueness Filter\"}",
+ "at": 1798679065.2935572
+}

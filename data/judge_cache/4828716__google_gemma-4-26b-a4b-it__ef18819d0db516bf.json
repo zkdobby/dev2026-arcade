@@ -1,0 +1,6 @@
+{
+ "post_id": 4828716,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 9, \"technical_execution\": 10, \"writing_quality\": 9, \"partner_tech_use\": 9, \"comment\": \"TabPFN predicts the frost and Gemma plants the seeds\", \"power_up\": \"Tabular Foundation Regression\"}\n```",
+ "at": 1798679142.1828413
+}

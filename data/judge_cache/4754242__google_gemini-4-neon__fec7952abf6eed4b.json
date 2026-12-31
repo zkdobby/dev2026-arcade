@@ -1,0 +1,6 @@
+{
+ "post_id": 4754242,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 8, \"technical_execution\": 8, \"writing_quality\": 7, \"partner_tech_use\": 8, \"comment\": \"Fudge one score and verify.py shouts NOT VERIFIED on Ed25519-signed results!\", \"power_up\": \"Signed Recomputable Judging\"}",
+ "at": 1798679153.0215724
+}

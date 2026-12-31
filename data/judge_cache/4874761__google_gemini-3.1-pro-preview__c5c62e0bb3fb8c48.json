@@ -1,0 +1,6 @@
+{
+ "post_id": 4874761,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 10,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 9,\n  \"comment\": \"Objection overruled! You beat the Sunday bug by locking Gemma to pure transcription.\",\n  \"power_up\": \"Deterministic Rule Engine\"\n}",
+ "at": 1798679178.4409685
+}

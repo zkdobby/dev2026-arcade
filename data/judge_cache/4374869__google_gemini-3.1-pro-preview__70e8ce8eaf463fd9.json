@@ -1,0 +1,6 @@
+{
+ "post_id": 4374869,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 9,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 10,\n  \"comment\": \"C-C-C-COMBO BREAKER! Your bounded_repr crushed the FastAPI stall with a 38x speedup.\",\n  \"power_up\": \"Bounded Repr Evaluation\"\n}",
+ "at": 1798679085.4019735
+}

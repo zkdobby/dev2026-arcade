@@ -1,0 +1,6 @@
+{
+ "post_id": 4374582,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 7, \"technical_execution\": 9, \"writing_quality\": 8, \"partner_tech_use\": 9, \"comment\": \"UNSWALLOWED! Hooks ai@6 onError so sentry-mcp spans finally catch 401s and RetryErrors.\", \"power_up\": \"Stream onError Unwrapping\"}",
+ "at": 1798679074.9865298
+}

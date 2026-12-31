@@ -1,0 +1,6 @@
+{
+ "post_id": 4383286,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 5, \"technical_execution\": 7, \"writing_quality\": 8, \"partner_tech_use\": 1, \"comment\": \"One strip_suffix KO stops take_until from slicing org.github.io.git in half!\", \"power_up\": \"Boundary Suffix Stripping\"}",
+ "at": 1798679094.054833
+}

@@ -1,0 +1,6 @@
+{
+ "post_id": 4374582,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 8,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 10,\n  \"comment\": \"Routing that hidden Vercel SDK stream error into a captured Sentry exception is flawless!\",\n  \"power_up\": \"Stream Error Surfacing\"\n}",
+ "at": 1798679069.3234184
+}

@@ -1,0 +1,6 @@
+{
+ "post_id": 4369027,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 8, \"technical_execution\": 8, \"writing_quality\": 9, \"partner_tech_use\": 9, \"comment\": \"Alias trace busts silent fallback hiding gemini-3.6-flash inside streaming spans!\", \"power_up\": \"Differential Span Probing\"}",
+ "at": 1798679051.8051167
+}

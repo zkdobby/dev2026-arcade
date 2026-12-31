@@ -1,0 +1,6 @@
+{
+ "post_id": 4395684,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 9,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 10,\n  \"comment\": \"You restored 100 missing Gemini reasoning tokens to the Sentry JS SDK!\",\n  \"power_up\": \"Reasoning Token Recovery\"\n}",
+ "at": 1798679111.1525714
+}

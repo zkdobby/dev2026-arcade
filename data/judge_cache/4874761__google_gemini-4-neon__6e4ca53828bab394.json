@@ -1,0 +1,6 @@
+{
+ "post_id": 4874761,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 8, \"technical_execution\": 9, \"writing_quality\": 9, \"partner_tech_use\": 7, \"comment\": \"Gemma 3 4B copies the ticket, Python parses EXCEPT SUNDAY, weak appeals get KO'd!\", \"power_up\": \"Copy-Only Vision Guardrails\"}",
+ "at": 1798679170.574884
+}

@@ -1,0 +1,6 @@
+{
+ "post_id": 4369037,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 6, \"technical_execution\": 6, \"writing_quality\": 8, \"partner_tech_use\": 1, \"comment\": \"ORIGIN PILEUP CLEARED! Group.ts fallback unstacks the LED matrix, no Sentry in sight.\", \"power_up\": \"Dogfood Dispatch Fallback\"}",
+ "at": 1798679050.0513425
+}

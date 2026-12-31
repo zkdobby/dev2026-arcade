@@ -1,0 +1,6 @@
+{
+ "post_id": 4383289,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 8,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 10,\n  \"comment\": \"Dead fallback revived! Console apps finally report their SDK version to Sentry.\",\n  \"power_up\": \"Null Coalescing Fix\"\n}",
+ "at": 1798679091.8752604
+}

@@ -1,0 +1,6 @@
+{
+ "post_id": 5227669,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 9, \"technical_execution\": 9, \"writing_quality\": 9, \"partner_tech_use\": 10, \"comment\": \"BLITZ BLUFF BUSTED! Sentry caught 124 LLM timeouts letting the fallback engine win!\", \"power_up\": \"Fallback Attribution Tracing\"}",
+ "at": 1798679175.8160527
+}

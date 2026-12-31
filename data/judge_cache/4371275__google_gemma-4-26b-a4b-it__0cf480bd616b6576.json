@@ -1,0 +1,6 @@
+{
+ "post_id": 4371275,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 8, \"technical_execution\": 10, \"writing_quality\": 9, \"partner_tech_use\": 10, \"comment\": \"Custom state serialization saves the day for LangGraph traces\", \"power_up\": \"State Serialization\"}\n```",
+ "at": 1798679049.816648
+}

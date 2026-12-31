@@ -1,0 +1,6 @@
+{
+ "post_id": 4397435,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 6, \"technical_execution\": 7, \"writing_quality\": 7, \"partner_tech_use\": 7, \"comment\": \"One Gemini 3.5 Flash call, Zod parse retries, and a vanilla canvas Pup Card KO!\", \"power_up\": \"Structured Vision Pipeline\"}",
+ "at": 1798679126.0188503
+}

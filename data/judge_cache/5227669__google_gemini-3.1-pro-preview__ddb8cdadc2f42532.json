@@ -1,0 +1,6 @@
+{
+ "post_id": 5227669,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 10,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 10,\n  \"comment\": \"Busted! Sentry caught the fallback engine covering your model's 187 centipawn blunders.\",\n  \"power_up\": \"Agent Span Calibration\"\n}",
+ "at": 1798679171.657011
+}

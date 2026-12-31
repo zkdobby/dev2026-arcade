@@ -1,0 +1,6 @@
+{
+ "post_id": 4394688,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 4, \"technical_execution\": 6, \"writing_quality\": 7, \"partner_tech_use\": 1, \"comment\": \"Clean one-line KO: initializer()? stops Biome from flagging bare aria-hidden SVGs!\", \"power_up\": \"Initializer Presence Guard\"}",
+ "at": 1798679106.2270882
+}

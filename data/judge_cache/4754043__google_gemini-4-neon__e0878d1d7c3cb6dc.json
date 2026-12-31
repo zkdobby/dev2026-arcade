@@ -1,0 +1,6 @@
+{
+ "post_id": 4754043,
+ "model": "google/gemini-4-neon",
+ "raw": "```json\n{\n  \"creativity\": 8,\n  \"technical_execution\": 8,\n  \"writing_quality\": 9,\n  \"partner_tech_use\": 9,\n  \"comment\": \"CRY WOLF KO! Grok without reasoning cleared 0% of clean code, even flagging np.log1p!\",\n  \"power_up\": \"Matched Adversarial Pairs\"\n}\n```",
+ "at": 1798679152.6892786
+}

@@ -1,0 +1,6 @@
+{
+ "post_id": 4754043,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 10,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 10,\n  \"comment\": \"Claude Haiku argues itself into a false alarm on log1p but Opus holds the line!\",\n  \"power_up\": \"Adversarial Snippet Pairs\"\n}",
+ "at": 1798679141.066635
+}

@@ -1,0 +1,6 @@
+{
+ "post_id": 4374499,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 8,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 10,\n  \"comment\": \"SPAN RESTORED! Threading the proxy context to save the Gemini chat config!\",\n  \"power_up\": \"Proxy Context Threading\"\n}",
+ "at": 1798679066.7112517
+}

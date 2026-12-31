@@ -1,0 +1,6 @@
+{
+ "post_id": 4828716,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 9,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 9,\n  \"comment\": \"Gemma writes the planting plan while TabPFN crunches NOAA frost dates offline.\",\n  \"power_up\": \"Offline Tabular Baking\"\n}",
+ "at": 1798679154.0439048
+}

@@ -1,0 +1,6 @@
+{
+ "post_id": 4374499,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 7, \"technical_execution\": 10, \"writing_quality\": 9, \"partner_tech_use\": 10, \"comment\": \"The Gemini configuration is back in the trace with a perfect knockout\", \"power_up\": \"Context Threading\"}\n```",
+ "at": 1798679051.2065635
+}

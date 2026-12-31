@@ -1,0 +1,6 @@
+{
+ "post_id": 4383289,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 6, \"technical_execution\": 8, \"writing_quality\": 8, \"partner_tech_use\": 8, \"comment\": \"KO on a dead Scope.Sdk fallback, restoring sentry.sdk.name for .NET console apps!\", \"power_up\": \"Field-Level Null Fallback\"}",
+ "at": 1798679099.8662894
+}

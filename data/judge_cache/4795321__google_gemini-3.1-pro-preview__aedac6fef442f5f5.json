@@ -1,0 +1,6 @@
+{
+ "post_id": 4795321,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 10,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 10,\n  \"comment\": \"Zero-width monsters denied! A flawless local bedtime engine with TabPFN sleep tuning.\",\n  \"power_up\": \"TabPFN Sleep Tuning\"\n}",
+ "at": 1798679156.829058
+}

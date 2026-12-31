@@ -1,0 +1,6 @@
+{
+ "post_id": 4728443,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 9,\n  \"technical_execution\": 9,\n  \"writing_quality\": 9,\n  \"partner_tech_use\": 10,\n  \"comment\": \"Still True agent blocks stale Next.js fetch caching using Sanity Context conflicts!\",\n  \"power_up\": \"Context Conflict Resolution\"\n}",
+ "at": 1798679128.4661634
+}

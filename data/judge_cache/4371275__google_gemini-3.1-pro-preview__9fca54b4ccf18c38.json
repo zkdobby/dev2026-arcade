@@ -1,0 +1,6 @@
+{
+ "post_id": 4371275,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 8,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 10,\n  \"comment\": \"Custom state serialized! The LangGraph trace finally reveals its hidden Gemini poem!\",\n  \"power_up\": \"Custom State Serialization\"\n}",
+ "at": 1798679056.9829237
+}

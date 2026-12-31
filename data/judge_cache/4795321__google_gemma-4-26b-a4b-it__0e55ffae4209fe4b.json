@@ -1,0 +1,6 @@
+{
+ "post_id": 4795321,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 10, \"technical_execution\": 10, \"writing_quality\": 9, \"partner_tech_use\": 10, \"comment\": \"Nightjar turns local Gemma weights into a cozy bedtime ritual with zero cloud latency\", \"power_up\": \"In-context Tuning\"}\n```",
+ "at": 1798679137.964088
+}

@@ -1,0 +1,1416 @@
+{
+  "player": {
+    "name": "Asuran",
+    "username": "zkasuran",
+    "joined": "Aug 11, 2026"
+  },
+  "formula": "level score = round(mean of all 4 criteria (1-10) across all judges * 1000) + reactions * 50 + comments * 100; world total = sum of its level scores; high score = sum of all world totals",
+  "judges": [
+    "google/gemma-4-26b-a4b-it",
+    "google/gemini-3.1-pro-preview",
+    "google/gemini-4-neon"
+  ],
+  "worlds": [
+    {
+      "id": "w1",
+      "name": "WORLD 1: THE BUG SWAMP",
+      "partner": "Sentry Bug Smash",
+      "months": [
+        "2026-08"
+      ],
+      "levels": [
+        {
+          "post_id": 4369027,
+          "title": "Sentry's trace said gemini-flash-latest. Google served gemini-3.6-flash.",
+          "url": "https://dev.to/zkasuran/sentrys-trace-said-gemini-flash-latest-google-served-gemini-36-flash-2j7a",
+          "date": "2026-08-11",
+          "reactions": 5,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 9,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "The differential probe just crushed that silent fallback bug",
+              "power_up": "Differential Probing"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 10,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "Proving 510 passing tests wrong with a differential probe is elite debugging.",
+              "power_up": "Differential Probe"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 8,
+              "technical_execution": 8,
+              "writing_quality": 9,
+              "partner_tech_use": 9,
+              "comment": "Alias trace busts silent fallback hiding gemini-3.6-flash inside streaming spans!",
+              "power_up": "Differential Span Probing"
+            }
+          },
+          "avg": {
+            "creativity": 9.0,
+            "technical_execution": 9.33,
+            "writing_quality": 9.67,
+            "partner_tech_use": 9.67
+          },
+          "judge_points": 9417,
+          "score": 9667,
+          "comment": "Alias trace busts silent fallback hiding gemini-3.6-flash inside streaming spans!",
+          "power_up": "Differential Span Probing"
+        },
+        {
+          "post_id": 4369037,
+          "title": "A documented prop that silently stacked every component at the origin",
+          "url": "https://dev.to/zkasuran/a-documented-prop-that-silently-stacked-every-component-at-the-origin-5h0f",
+          "date": "2026-08-11",
+          "reactions": 1,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 8,
+              "technical_execution": 9,
+              "writing_quality": 9,
+              "partner_tech_use": 7,
+              "comment": "The silent origin stack has been crushed by a fallback pack layout",
+              "power_up": "Behavioral Regression Testing"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 7,
+              "technical_execution": 8,
+              "writing_quality": 9,
+              "partner_tech_use": 1,
+              "comment": "Four components stacked at the origin but Sentry is missing from this PCB layout!",
+              "power_up": "Asserting The Bug"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 6,
+              "technical_execution": 6,
+              "writing_quality": 8,
+              "partner_tech_use": 1,
+              "comment": "ORIGIN PILEUP CLEARED! Group.ts fallback unstacks the LED matrix, no Sentry in sight.",
+              "power_up": "Dogfood Dispatch Fallback"
+            }
+          },
+          "avg": {
+            "creativity": 7.0,
+            "technical_execution": 7.67,
+            "writing_quality": 8.67,
+            "partner_tech_use": 3.0
+          },
+          "judge_points": 6583,
+          "score": 6633,
+          "comment": "The silent origin stack has been crushed by a fallback pack layout",
+          "power_up": "Behavioral Regression Testing"
+        },
+        {
+          "post_id": 4369091,
+          "title": "The sparring partner was reading my config file",
+          "url": "https://dev.to/zkasuran/the-sparring-partner-was-reading-my-config-file-ljm",
+          "date": "2026-08-11",
+          "reactions": 3,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 9,
+              "technical_execution": 8,
+              "writing_quality": 10,
+              "partner_tech_use": 2,
+              "comment": "A massive win turns into a total wipeout because of a single environment variable",
+              "power_up": "Invariant Verification"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 8,
+              "technical_execution": 7,
+              "writing_quality": 9,
+              "partner_tech_use": 1,
+              "comment": "You starved your own herd with a shared config variable but forgot to use Sentry.",
+              "power_up": "Inert Partner Validation"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 8,
+              "technical_execution": 6,
+              "writing_quality": 8,
+              "partner_tech_use": 1,
+              "comment": "KAGG_P poisoned both bots, turning a 16-0 blowout into an 0-16 knockout!",
+              "power_up": "Inert Partner Check"
+            }
+          },
+          "avg": {
+            "creativity": 8.33,
+            "technical_execution": 7.0,
+            "writing_quality": 9.0,
+            "partner_tech_use": 1.33
+          },
+          "judge_points": 6417,
+          "score": 6567,
+          "comment": "KAGG_P poisoned both bots, turning a 16-0 blowout into an 0-16 knockout!",
+          "power_up": "Inert Partner Check"
+        },
+        {
+          "post_id": 4369092,
+          "title": "Nine green tests and a parser that never worked once",
+          "url": "https://dev.to/zkasuran/nine-green-tests-and-a-parser-that-never-worked-once-4m3i",
+          "date": "2026-08-11",
+          "reactions": 6,
+          "comments": 1,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 8,
+              "technical_execution": 7,
+              "writing_quality": 9,
+              "partner_tech_use": 3,
+              "comment": "The green test suite was a total lie",
+              "power_up": "Ambiguity Enforcement"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 8,
+              "technical_execution": 7,
+              "writing_quality": 9,
+              "partner_tech_use": 1,
+              "comment": "A green test suite hides the truth until the find method exposes the decoy transfer!",
+              "power_up": "Loud Failure Testing"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 6,
+              "technical_execution": 6,
+              "writing_quality": 7,
+              "partner_tech_use": 1,
+              "comment": "Nine green Monad tests hid a .find() parser bug, with zero Sentry tech in sight!",
+              "power_up": "Strict Uniqueness Filter"
+            }
+          },
+          "avg": {
+            "creativity": 7.33,
+            "technical_execution": 6.67,
+            "writing_quality": 8.33,
+            "partner_tech_use": 1.67
+          },
+          "judge_points": 6000,
+          "score": 6400,
+          "comment": "Nine green Monad tests hid a .find() parser bug, with zero Sentry tech in sight!",
+          "power_up": "Strict Uniqueness Filter"
+        },
+        {
+          "post_id": 4371275,
+          "title": "The LangGraph agent trace that quietly lost its input and output",
+          "url": "https://dev.to/zkasuran/the-langgraph-agent-trace-that-quietly-lost-its-input-and-output-3cbd",
+          "date": "2026-08-11",
+          "reactions": 8,
+          "comments": 1,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "Custom state serialization saves the day for LangGraph traces",
+              "power_up": "State Serialization"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "Custom state serialized! The LangGraph trace finally reveals its hidden Gemini poem!",
+              "power_up": "Custom State Serialization"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 7,
+              "technical_execution": 8,
+              "writing_quality": 8,
+              "partner_tech_use": 8,
+              "comment": "Silent empty spans knocked out! Custom LangGraph state lands in gen_ai.invoke_agent!",
+              "power_up": "Custom State Serialization"
+            }
+          },
+          "avg": {
+            "creativity": 7.67,
+            "technical_execution": 9.33,
+            "writing_quality": 9.0,
+            "partner_tech_use": 9.33
+          },
+          "judge_points": 8833,
+          "score": 9333,
+          "comment": "Silent empty spans knocked out! Custom LangGraph state lands in gen_ai.invoke_agent!",
+          "power_up": "Custom State Serialization"
+        },
+        {
+          "post_id": 4374499,
+          "title": "Bug Smash: restoring dropped Gemini chat config in Sentry's JavaScript SDK",
+          "url": "https://dev.to/zkasuran/bug-smash-restoring-dropped-gemini-chat-config-in-sentrys-javascript-sdk-2n9a",
+          "date": "2026-08-12",
+          "reactions": 25,
+          "comments": 9,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 7,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "The Gemini configuration is back in the trace with a perfect knockout",
+              "power_up": "Context Threading"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "SPAN RESTORED! Threading the proxy context to save the Gemini chat config!",
+              "power_up": "Proxy Context Threading"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 6,
+              "technical_execution": 8,
+              "writing_quality": 8,
+              "partner_tech_use": 8,
+              "comment": "Direct hit on #20086! Threaded chats.create config back onto Gemini sendMessage spans!",
+              "power_up": "Proxy Context Threading"
+            }
+          },
+          "avg": {
+            "creativity": 7.0,
+            "technical_execution": 9.33,
+            "writing_quality": 9.0,
+            "partner_tech_use": 9.33
+          },
+          "judge_points": 8667,
+          "score": 10817,
+          "comment": "Direct hit on #20086! Threaded chats.create config back onto Gemini sendMessage spans!",
+          "power_up": "Proxy Context Threading"
+        },
+        {
+          "post_id": 4374582,
+          "title": "Surfacing swallowed provider errors in the Sentry MCP test client",
+          "url": "https://dev.to/zkasuran/surfacing-swallowed-provider-errors-in-the-sentry-mcp-test-client-4a6d",
+          "date": "2026-08-12",
+          "reactions": 0,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 7,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "That silent stream error just got crushed by a perfect onError implementation",
+              "power_up": "Error Unwrapping"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "Routing that hidden Vercel SDK stream error into a captured Sentry exception is flawless!",
+              "power_up": "Stream Error Surfacing"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 7,
+              "technical_execution": 9,
+              "writing_quality": 8,
+              "partner_tech_use": 9,
+              "comment": "UNSWALLOWED! Hooks ai@6 onError so sentry-mcp spans finally catch 401s and RetryErrors.",
+              "power_up": "Stream onError Unwrapping"
+            }
+          },
+          "avg": {
+            "creativity": 7.33,
+            "technical_execution": 9.67,
+            "writing_quality": 9.0,
+            "partner_tech_use": 9.67
+          },
+          "judge_points": 8917,
+          "score": 8917,
+          "comment": "UNSWALLOWED! Hooks ai@6 onError so sentry-mcp spans finally catch 401s and RetryErrors.",
+          "power_up": "Stream onError Unwrapping"
+        },
+        {
+          "post_id": 4374869,
+          "title": "Stop the event loop stall: a Sentry Python SDK fix for slow local-variable capture",
+          "url": "https://dev.to/zkasuran/stop-the-event-loop-stall-a-sentry-python-sdk-fix-for-slow-local-variable-capture-4lm6",
+          "date": "2026-08-12",
+          "reactions": 3,
+          "comments": 1,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "That bounded repr implementation just crushed the FastAPI router recursion",
+              "power_up": "Bounded Repr Rendering"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 9,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "C-C-C-COMBO BREAKER! Your bounded_repr crushed the FastAPI stall with a 38x speedup.",
+              "power_up": "Bounded Repr Evaluation"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 8,
+              "technical_execution": 8,
+              "writing_quality": 9,
+              "partner_tech_use": 9,
+              "comment": "KO! bounded_repr cuts 800-route FastAPI local capture 38x and saves the event loop!",
+              "power_up": "Bounded Incremental Repr"
+            }
+          },
+          "avg": {
+            "creativity": 8.33,
+            "technical_execution": 9.33,
+            "writing_quality": 9.33,
+            "partner_tech_use": 9.67
+          },
+          "judge_points": 9167,
+          "score": 9417,
+          "comment": "KO! bounded_repr cuts 800-route FastAPI local capture 38x and saves the event loop!",
+          "power_up": "Bounded Incremental Repr"
+        },
+        {
+          "post_id": 4376141,
+          "title": "A single failed flush was silently killing telemetry in the Sentry Python SDK",
+          "url": "https://dev.to/zkasuran/a-single-failed-flush-was-silently-killing-telemetry-in-the-sentry-python-sdk-4bgo",
+          "date": "2026-08-12",
+          "reactions": 8,
+          "comments": 1,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 7,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "The silent killer is defeated by a single internal exception guard",
+              "power_up": "Exception Guarding"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "Thread revived! You wrapped the Python SDK flush loop to stop silent telemetry drops.",
+              "power_up": "Flush Loop Rescue"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 6,
+              "technical_execution": 7,
+              "writing_quality": 8,
+              "partner_tech_use": 8,
+              "comment": "THREAD SAVED! capture_internal_exceptions keeps sentry-python's Batcher alive!",
+              "power_up": "Flush Loop Exception Guard"
+            }
+          },
+          "avg": {
+            "creativity": 7.0,
+            "technical_execution": 9.0,
+            "writing_quality": 9.0,
+            "partner_tech_use": 9.33
+          },
+          "judge_points": 8583,
+          "score": 9083,
+          "comment": "THREAD SAVED! capture_internal_exceptions keeps sentry-python's Batcher alive!",
+          "power_up": "Flush Loop Exception Guard"
+        },
+        {
+          "post_id": 4383286,
+          "title": "The .git substring that broke but pr new for GitHub Pages repos",
+          "url": "https://dev.to/zkasuran/the-git-substring-that-broke-but-pr-new-for-github-pages-repos-4gbd",
+          "date": "2026-08-13",
+          "reactions": 1,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 7,
+              "comment": "That substring trap was a knockout blow for the github io repo",
+              "power_up": "Suffix Stripping"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 1,
+              "comment": "C-C-C-COMBO BREAKER! You dodged the take_until trap and stripped that .git suffix!",
+              "power_up": "Substring Dodge"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 5,
+              "technical_execution": 7,
+              "writing_quality": 8,
+              "partner_tech_use": 1,
+              "comment": "One strip_suffix KO stops take_until from slicing org.github.io.git in half!",
+              "power_up": "Boundary Suffix Stripping"
+            }
+          },
+          "avg": {
+            "creativity": 7.0,
+            "technical_execution": 9.0,
+            "writing_quality": 9.0,
+            "partner_tech_use": 3.0
+          },
+          "judge_points": 7000,
+          "score": 7050,
+          "comment": "One strip_suffix KO stops take_until from slicing org.github.io.git in half!",
+          "power_up": "Boundary Suffix Stripping"
+        },
+        {
+          "post_id": 4383289,
+          "title": "The fallback that never fired: empty SDK name and version in Sentry .NET console apps",
+          "url": "https://dev.to/zkasuran/the-fallback-that-never-fired-empty-sdk-name-and-version-in-sentry-net-console-apps-5c4c",
+          "date": "2026-08-13",
+          "reactions": 1,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "The null coalescing operator just met its match in that empty SdkVersion object",
+              "power_up": "Null Coalescing Rescue"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "Dead fallback revived! Console apps finally report their SDK version to Sentry.",
+              "power_up": "Null Coalescing Fix"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 6,
+              "technical_execution": 8,
+              "writing_quality": 8,
+              "partner_tech_use": 8,
+              "comment": "KO on a dead Scope.Sdk fallback, restoring sentry.sdk.name for .NET console apps!",
+              "power_up": "Field-Level Null Fallback"
+            }
+          },
+          "avg": {
+            "creativity": 7.33,
+            "technical_execution": 9.33,
+            "writing_quality": 9.0,
+            "partner_tech_use": 9.33
+          },
+          "judge_points": 8750,
+          "score": 8800,
+          "comment": "KO on a dead Scope.Sdk fallback, restoring sentry.sdk.name for .NET console apps!",
+          "power_up": "Field-Level Null Fallback"
+        },
+        {
+          "post_id": 4394688,
+          "title": "The hidden svg Biome flagged anyway: a noSvgWithoutTitle false positive",
+          "url": "https://dev.to/zkasuran/the-hidden-svg-biome-flagged-anyway-a-nosvgwithouttitle-false-positive-51jh",
+          "date": "2026-08-14",
+          "reactions": 3,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 7,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 8,
+              "comment": "The shorthand initializer short circuit delivers a knockout blow",
+              "power_up": "Question Mark Operator"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 6,
+              "technical_execution": 8,
+              "writing_quality": 9,
+              "partner_tech_use": 1,
+              "comment": "A single Rust question mark short-circuits the JSX shorthand bug!",
+              "power_up": "Option Short-Circuit"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 4,
+              "technical_execution": 6,
+              "writing_quality": 7,
+              "partner_tech_use": 1,
+              "comment": "Clean one-line KO: initializer()? stops Biome from flagging bare aria-hidden SVGs!",
+              "power_up": "Initializer Presence Guard"
+            }
+          },
+          "avg": {
+            "creativity": 5.67,
+            "technical_execution": 8.0,
+            "writing_quality": 8.33,
+            "partner_tech_use": 3.33
+          },
+          "judge_points": 6333,
+          "score": 6483,
+          "comment": "Clean one-line KO: initializer()? stops Biome from flagging bare aria-hidden SVGs!",
+          "power_up": "Initializer Presence Guard"
+        },
+        {
+          "post_id": 4395483,
+          "title": "One tool call, counted twice: a Google GenAI streaming double-dip in Sentry's JS SDK",
+          "url": "https://dev.to/zkasuran/one-tool-call-counted-twice-a-google-genai-streaming-double-dip-in-sentrys-js-sdk-4l4p",
+          "date": "2026-08-14",
+          "reactions": 2,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "Double dip eliminated with a single source of truth",
+              "power_up": "Single Source Truth"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "You stopped the controlLight double dip by tracing that sneaky GenAI getter!",
+              "power_up": "Stream Chunk Deduplication"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 7,
+              "technical_execution": 8,
+              "writing_quality": 8,
+              "partner_tech_use": 8,
+              "comment": "Traced chunk.functionCalls to its getter and squashed the GenAI tool-call double-dip!",
+              "power_up": "Live Stream Replay"
+            }
+          },
+          "avg": {
+            "creativity": 7.67,
+            "technical_execution": 9.33,
+            "writing_quality": 9.0,
+            "partner_tech_use": 9.33
+          },
+          "judge_points": 8833,
+          "score": 8933,
+          "comment": "Traced chunk.functionCalls to its getter and squashed the GenAI tool-call double-dip!",
+          "power_up": "Live Stream Replay"
+        },
+        {
+          "post_id": 4395684,
+          "title": "The reasoning tokens Sentry's Vercel AI traces dropped for Gemini",
+          "url": "https://dev.to/zkasuran/the-reasoning-tokens-sentrys-vercel-ai-traces-dropped-for-gemini-3ib2",
+          "date": "2026-08-14",
+          "reactions": 3,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 8,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "The reasoning tokens are no longer missing from the Gemini trace",
+              "power_up": "Metadata Extraction"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 9,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "You restored 100 missing Gemini reasoning tokens to the Sentry JS SDK!",
+              "power_up": "Reasoning Token Recovery"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 7,
+              "technical_execution": 8,
+              "writing_quality": 7,
+              "partner_tech_use": 8,
+              "comment": "100 missing Gemini thoughts tokens recovered in Sentry's Vercel AI traces! Direct hit!",
+              "power_up": "Provider Metadata Parsing"
+            }
+          },
+          "avg": {
+            "creativity": 8.0,
+            "technical_execution": 9.33,
+            "writing_quality": 8.67,
+            "partner_tech_use": 9.33
+          },
+          "judge_points": 8833,
+          "score": 8983,
+          "comment": "100 missing Gemini thoughts tokens recovered in Sentry's Vercel AI traces! Direct hit!",
+          "power_up": "Provider Metadata Parsing"
+        },
+        {
+          "post_id": 4421387,
+          "title": "My scanner was wrong 22 times and its own proof certified every one",
+          "url": "https://dev.to/zkasuran/my-scanner-was-wrong-22-times-and-its-own-proof-certified-every-one-2m5n",
+          "date": "2026-08-18",
+          "reactions": 4,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 9,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 4,
+              "comment": "The proof mode just certified its own failure with a green badge",
+              "power_up": "Independent Verification"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 8,
+              "technical_execution": 8,
+              "writing_quality": 9,
+              "partner_tech_use": 1,
+              "comment": "FLAWLESS VICTORY over 22 false positives, but Sentry was MIA!",
+              "power_up": "Independent Verification"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 8,
+              "technical_execution": 8,
+              "writing_quality": 9,
+              "partner_tech_use": 2,
+              "comment": "22 false positives stamped REPRODUCED until margyn smashed its own circular proof!",
+              "power_up": "Independent Premise Verification"
+            }
+          },
+          "avg": {
+            "creativity": 8.33,
+            "technical_execution": 8.67,
+            "writing_quality": 9.0,
+            "partner_tech_use": 2.33
+          },
+          "judge_points": 7083,
+          "score": 7283,
+          "comment": "22 false positives stamped REPRODUCED until margyn smashed its own circular proof!",
+          "power_up": "Independent Verification"
+        }
+      ],
+      "total": 124366
+    },
+    {
+      "id": "w2",
+      "name": "WORLD 2: THE WEEKEND WARP ZONE",
+      "partner": "Weekend Challenge",
+      "months": [
+        "2026-08",
+        "2026-09"
+      ],
+      "levels": [
+        {
+          "post_id": 4397435,
+          "title": "Pup Card: what's your dog really thinking? (Gemini 3.5 Flash)",
+          "url": "https://dev.to/zkasuran/pup-card-whats-your-dog-really-thinking-gemini-35-flash-3bhm",
+          "date": "2026-08-14",
+          "reactions": 4,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 8,
+              "technical_execution": 9,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "A perfect multimodal knockout with structured JSON precision",
+              "power_up": "Multimodal JSON Schema"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 8,
+              "technical_execution": 9,
+              "writing_quality": 9,
+              "partner_tech_use": 9,
+              "comment": "Multimodal JSON parsing gives this dog reader a flawless pedigree!",
+              "power_up": "Structured Multimodal Analysis"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 6,
+              "technical_execution": 7,
+              "writing_quality": 7,
+              "partner_tech_use": 7,
+              "comment": "One Gemini 3.5 Flash call, Zod parse retries, and a vanilla canvas Pup Card KO!",
+              "power_up": "Structured Vision Pipeline"
+            }
+          },
+          "avg": {
+            "creativity": 7.33,
+            "technical_execution": 8.33,
+            "writing_quality": 8.33,
+            "partner_tech_use": 8.67
+          },
+          "judge_points": 8167,
+          "score": 8367,
+          "comment": "One Gemini 3.5 Flash call, Zod parse retries, and a vanilla canvas Pup Card KO!",
+          "power_up": "Structured Vision Pipeline"
+        },
+        {
+          "post_id": 4584930,
+          "title": "A charity does not close because its overhead was too high. I checked 328,186 tax returns.",
+          "url": "https://dev.to/zkasuran/a-charity-does-not-close-because-its-overhead-was-too-high-i-checked-328186-tax-returns-kha",
+          "date": "2026-09-06",
+          "reactions": 11,
+          "comments": 1,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 10,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 9,
+              "comment": "The starvation cycle is crushed by a massive 328,186 tax return audit",
+              "power_up": "Static Inverted Index"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 10,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "A 328,186 tax return takedown powered by hand-built Solana wire formats!",
+              "power_up": "Static Inverted Index"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 9,
+              "technical_execution": 9,
+              "writing_quality": 9,
+              "partner_tech_use": 8,
+              "comment": "328,186 TAX RETURNS CRUNCHED, 2,048 STATIC SEARCH SHARDS, ZERO RUNTIME DATABASE!",
+              "power_up": "Static Sharded Index"
+            }
+          },
+          "avg": {
+            "creativity": 9.67,
+            "technical_execution": 9.67,
+            "writing_quality": 9.67,
+            "partner_tech_use": 9.0
+          },
+          "judge_points": 9500,
+          "score": 10150,
+          "comment": "328,186 TAX RETURNS CRUNCHED, 2,048 STATIC SEARCH SHARDS, ZERO RUNTIME DATABASE!",
+          "power_up": "Static Inverted Index"
+        }
+      ],
+      "total": 18517
+    },
+    {
+      "id": "w3",
+      "name": "WORLD 3: THE CONTENT LAKE",
+      "partner": "Sanity",
+      "months": [
+        "2026-09"
+      ],
+      "levels": [
+        {
+          "post_id": 4728443,
+          "title": "I built an agent that refuses to answer Next.js from stale docs",
+          "url": "https://dev.to/zkasuran/i-built-an-agent-that-refuses-to-answer-nextjs-from-stale-docs-410k",
+          "date": "2026-09-24",
+          "reactions": 2,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 9,
+              "technical_execution": 9,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "Still True crushes hallucinations with structured conflict detection",
+              "power_up": "Structure Driven Retrieval"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 9,
+              "technical_execution": 9,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "Still True agent blocks stale Next.js fetch caching using Sanity Context conflicts!",
+              "power_up": "Context Conflict Resolution"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 8,
+              "technical_execution": 8,
+              "writing_quality": 8,
+              "partner_tech_use": 9,
+              "comment": "STALE DOCS KO! Still True exposes Next.js fetch caching conflicts via Sanity Context!",
+              "power_up": "Conflict-Aware Context Retrieval"
+            }
+          },
+          "avg": {
+            "creativity": 8.67,
+            "technical_execution": 8.67,
+            "writing_quality": 8.67,
+            "partner_tech_use": 9.67
+          },
+          "judge_points": 8917,
+          "score": 9017,
+          "comment": "Still True agent blocks stale Next.js fetch caching using Sanity Context conflicts!",
+          "power_up": "Context Conflict Resolution"
+        },
+        {
+          "post_id": 4728475,
+          "title": "I vibe-coded a Next.js knowledge base that argues with itself",
+          "url": "https://dev.to/zkasuran/i-vibe-coded-a-nextjs-knowledge-base-that-argues-with-itself-fkn",
+          "date": "2026-09-24",
+          "reactions": 2,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 10,
+              "technical_execution": 9,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "The claimEdge relationship model turns data conflicts into a feature",
+              "power_up": "Relational Edge Modeling"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 10,
+              "technical_execution": 9,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "Typed claim edges map Next.js contradictions for a flawless victory!",
+              "power_up": "Typed Claim Edges"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 8,
+              "technical_execution": 8,
+              "writing_quality": 8,
+              "partner_tech_use": 9,
+              "comment": "Typed claimEdge docs and amber conflict links turn Next.js truth into a live showdown!",
+              "power_up": "Contradiction Edge Modeling"
+            }
+          },
+          "avg": {
+            "creativity": 9.33,
+            "technical_execution": 8.67,
+            "writing_quality": 9.0,
+            "partner_tech_use": 9.67
+          },
+          "judge_points": 9167,
+          "score": 9267,
+          "comment": "Typed claimEdge docs and amber conflict links turn Next.js truth into a live showdown!",
+          "power_up": "Contradiction Edge Modeling"
+        }
+      ],
+      "total": 18284
+    },
+    {
+      "id": "w4",
+      "name": "WORLD 4: THE DATA DUNGEON",
+      "partner": "Kaggle",
+      "months": [
+        "2026-09"
+      ],
+      "levels": [
+        {
+          "post_id": 4754043,
+          "title": "AI models catch bad code, then cry wolf on the good code",
+          "url": "https://dev.to/zkasuran/ai-models-catch-bad-code-then-cry-wolf-on-the-good-code-3e55",
+          "date": "2026-09-27",
+          "reactions": 0,
+          "comments": 1,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 10,
+              "technical_execution": 9,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "The log1p exception exposes the gap between pattern matching and true reasoning",
+              "power_up": "Adversarial Pair Benchmarking"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 10,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "Claude Haiku argues itself into a false alarm on log1p but Opus holds the line!",
+              "power_up": "Adversarial Snippet Pairs"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 8,
+              "technical_execution": 8,
+              "writing_quality": 9,
+              "partner_tech_use": 9,
+              "comment": "CRY WOLF KO! Grok without reasoning cleared 0% of clean code, even flagging np.log1p!",
+              "power_up": "Matched Adversarial Pairs"
+            }
+          },
+          "avg": {
+            "creativity": 9.33,
+            "technical_execution": 9.0,
+            "writing_quality": 9.33,
+            "partner_tech_use": 9.67
+          },
+          "judge_points": 9333,
+          "score": 9433,
+          "comment": "CRY WOLF KO! Grok without reasoning cleared 0% of clean code, even flagging np.log1p!",
+          "power_up": "Matched Adversarial Pairs"
+        }
+      ],
+      "total": 9433
+    },
+    {
+      "id": "w5",
+      "name": "WORLD 5: THE DOG BOWL",
+      "partner": "Dogfood Hackathon",
+      "months": [
+        "2026-09"
+      ],
+      "levels": [
+        {
+          "post_id": 4754242,
+          "title": "Signed hackathon results anyone can recompute and verify",
+          "url": "https://dev.to/zkasuran/signed-hackathon-results-anyone-can-recompute-and-verify-4f59",
+          "date": "2026-09-27",
+          "reactions": 2,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 9,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 9,
+              "comment": "The Ed25519 signature makes tampering impossible",
+              "power_up": "Bias-Removed Shrinkage"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 9,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "Ed25519 signatures and shrinkage estimators lock in prj_16 as the verified victor!",
+              "power_up": "Verifiable Judging Engine"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 8,
+              "technical_execution": 8,
+              "writing_quality": 7,
+              "partner_tech_use": 8,
+              "comment": "Fudge one score and verify.py shouts NOT VERIFIED on Ed25519-signed results!",
+              "power_up": "Signed Recomputable Judging"
+            }
+          },
+          "avg": {
+            "creativity": 8.67,
+            "technical_execution": 9.33,
+            "writing_quality": 8.33,
+            "partner_tech_use": 9.0
+          },
+          "judge_points": 8833,
+          "score": 8933,
+          "comment": "Ed25519 signatures and shrinkage estimators lock in prj_16 as the verified victor!",
+          "power_up": "Verifiable Judging Engine"
+        }
+      ],
+      "total": 8933
+    },
+    {
+      "id": "w6",
+      "name": "WORLD 6: THE GEMMA GROVE",
+      "partner": "Hugging Face x Gemma (hf26)",
+      "months": [
+        "2026-10"
+      ],
+      "levels": [
+        {
+          "post_id": 4795321,
+          "title": "I built my brother a bedtime storyteller that runs on his laptop",
+          "url": "https://dev.to/zkasuran/i-built-my-brother-a-bedtime-storyteller-that-runs-on-his-laptop-1lpf",
+          "date": "2026-10-04",
+          "reactions": 9,
+          "comments": 4,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 10,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "Nightjar turns local Gemma weights into a cozy bedtime ritual with zero cloud latency",
+              "power_up": "In-context Tuning"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 10,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "Zero-width monsters denied! A flawless local bedtime engine with TabPFN sleep tuning.",
+              "power_up": "TabPFN Sleep Tuning"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 9,
+              "technical_execution": 9,
+              "writing_quality": 9,
+              "partner_tech_use": 8,
+              "comment": "Gemma 3 writes, Kokoro syncs every word, and TabPFN tunes tomorrow's sleep time!",
+              "power_up": "TabPFN Bedtime Feedback Loop"
+            }
+          },
+          "avg": {
+            "creativity": 9.67,
+            "technical_execution": 9.67,
+            "writing_quality": 9.33,
+            "partner_tech_use": 9.33
+          },
+          "judge_points": 9500,
+          "score": 10350,
+          "comment": "Gemma 3 writes, Kokoro syncs every word, and TabPFN tunes tomorrow's sleep time!",
+          "power_up": "TabPFN Bedtime Feedback Loop"
+        },
+        {
+          "post_id": 4828716,
+          "title": "Frostline: what to plant this week, from your local frost dates",
+          "url": "https://dev.to/zkasuran/frostline-what-to-plant-this-week-from-your-local-frost-dates-3k2",
+          "date": "2026-10-10",
+          "reactions": 2,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 9,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 9,
+              "comment": "TabPFN predicts the frost and Gemma plants the seeds",
+              "power_up": "Tabular Foundation Regression"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 9,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 9,
+              "comment": "Gemma writes the planting plan while TabPFN crunches NOAA frost dates offline.",
+              "power_up": "Offline Tabular Baking"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 8,
+              "technical_execution": 8,
+              "writing_quality": 8,
+              "partner_tech_use": 6,
+              "comment": "Baked 16,353 NOAA frost points offline so Gemma serves garden plans without lag!",
+              "power_up": "Offline Grid Baking"
+            }
+          },
+          "avg": {
+            "creativity": 8.67,
+            "technical_execution": 9.33,
+            "writing_quality": 9.0,
+            "partner_tech_use": 8.0
+          },
+          "judge_points": 8750,
+          "score": 8850,
+          "comment": "Baked 16,353 NOAA frost points offline so Gemma serves garden plans without lag!",
+          "power_up": "Offline Grid Baking"
+        },
+        {
+          "post_id": 4874761,
+          "title": "Gemma read the parking sign perfectly. Then it got the rule wrong.",
+          "url": "https://dev.to/zkasuran/gemma-read-the-parking-sign-perfectly-then-it-got-the-rule-wrong-1kjh",
+          "date": "2026-10-19",
+          "reactions": 4,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 9,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 9,
+              "comment": "The parser beats the hallucination in this masterclass of local vision architecture",
+              "power_up": "Deterministic Guardrails"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 10,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 9,
+              "comment": "Objection overruled! You beat the Sunday bug by locking Gemma to pure transcription.",
+              "power_up": "Deterministic Rule Engine"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 8,
+              "technical_execution": 9,
+              "writing_quality": 9,
+              "partner_tech_use": 7,
+              "comment": "Gemma 3 4B copies the ticket, Python parses EXCEPT SUNDAY, weak appeals get KO'd!",
+              "power_up": "Copy-Only Vision Guardrails"
+            }
+          },
+          "avg": {
+            "creativity": 9.0,
+            "technical_execution": 9.67,
+            "writing_quality": 9.67,
+            "partner_tech_use": 8.33
+          },
+          "judge_points": 9167,
+          "score": 9367,
+          "comment": "Gemma 3 4B copies the ticket, Python parses EXCEPT SUNDAY, weak appeals get KO'd!",
+          "power_up": "Copy-Only Vision Guardrails"
+        }
+      ],
+      "total": 28567
+    },
+    {
+      "id": "w7",
+      "name": "WORLD 7: THE CHECKMATE CASTLE",
+      "partner": "Sentry Challenge",
+      "months": [
+        "2026-12"
+      ],
+      "levels": [
+        {
+          "post_id": 5227669,
+          "title": "My chess agent won. Its model played 1 move in 125.",
+          "url": "https://dev.to/zkasuran/my-chess-agent-won-its-model-played-1-move-in-125-2c7b",
+          "date": "2026-12-10",
+          "reactions": 4,
+          "comments": 12,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 9,
+              "technical_execution": 10,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "The engine was playing under the models name while the traces exposed the truth",
+              "power_up": "Latency-Aware Calibration"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 10,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "Busted! Sentry caught the fallback engine covering your model's 187 centipawn blunders.",
+              "power_up": "Agent Span Calibration"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 9,
+              "technical_execution": 9,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "BLITZ BLUFF BUSTED! Sentry caught 124 LLM timeouts letting the fallback engine win!",
+              "power_up": "Fallback Attribution Tracing"
+            }
+          },
+          "avg": {
+            "creativity": 9.33,
+            "technical_execution": 9.67,
+            "writing_quality": 9.33,
+            "partner_tech_use": 10.0
+          },
+          "judge_points": 9583,
+          "score": 10983,
+          "comment": "Busted! Sentry caught the fallback engine covering your model's 187 centipawn blunders.",
+          "power_up": "Agent Span Calibration"
+        }
+      ],
+      "total": 10983
+    },
+    {
+      "id": "w8",
+      "name": "WORLD 8: THE PULSE CAVERN",
+      "partner": "Presage",
+      "months": [
+        "2026-12"
+      ],
+      "levels": [
+        {
+          "post_id": 5367205,
+          "title": "Breathpass, the CAPTCHA you pass with your eyes closed",
+          "url": "https://dev.to/zkasuran/breathpass-the-captcha-you-pass-with-your-eyes-closed-1dig",
+          "date": "2026-12-25",
+          "reactions": 0,
+          "comments": 0,
+          "scores": {
+            "google/gemma-4-26b-a4b-it": {
+              "creativity": 10,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "A knockout blow for accessibility that turns breathing into a biometric shield",
+              "power_up": "Rhythmic Vital Verification"
+            },
+            "google/gemini-3.1-pro-preview": {
+              "creativity": 10,
+              "technical_execution": 10,
+              "writing_quality": 10,
+              "partner_tech_use": 10,
+              "comment": "Randomized breathing tones and live chest tracing crush the replay bot!",
+              "power_up": "Biometric Challenge Response"
+            },
+            "google/gemini-4-neon": {
+              "creativity": 9,
+              "technical_execution": 9,
+              "writing_quality": 9,
+              "partner_tech_use": 10,
+              "comment": "EYES SHUT, LUNGS SYNCED! Server-side breath traces crush 18 live replay bots!",
+              "power_up": "Cued Breath Verification"
+            }
+          },
+          "avg": {
+            "creativity": 9.67,
+            "technical_execution": 9.67,
+            "writing_quality": 9.67,
+            "partner_tech_use": 10.0
+          },
+          "judge_points": 9750,
+          "score": 9750,
+          "comment": "EYES SHUT, LUNGS SYNCED! Server-side breath traces crush 18 live replay bots!",
+          "power_up": "Cued Breath Verification"
+        }
+      ],
+      "total": 9750
+    }
+  ],
+  "side_quests": [
+    {
+      "post_id": 4421498,
+      "title": "I built a scanner that audits your test suite instead of your code",
+      "date": "2026-08-18",
+      "reactions": 5,
+      "comments": 2,
+      "url": "https://dev.to/zkasuran/i-built-a-scanner-that-audits-your-test-suite-instead-of-your-code-5c1g"
+    },
+    {
+      "post_id": 4509331,
+      "title": "A test said the server started. I deleted the server. It still passed.",
+      "date": "2026-08-28",
+      "reactions": 3,
+      "comments": 0,
+      "url": "https://dev.to/zkasuran/a-test-said-the-server-started-i-deleted-the-server-it-still-passed-5gch"
+    },
+    {
+      "post_id": 4577959,
+      "title": "My checkout said it was ready for a month. Nobody could have paid.",
+      "date": "2026-09-04",
+      "reactions": 1,
+      "comments": 0,
+      "url": "https://dev.to/zkasuran/my-checkout-said-it-was-ready-for-a-month-nobody-could-have-paid-3lb9"
+    },
+    {
+      "post_id": 4996727,
+      "title": "I fact-checked a blockchain's docs. 4 claims fail, 54 can't be checked, and one won't sit still.",
+      "date": "2026-11-08",
+      "reactions": 1,
+      "comments": 3,
+      "url": "https://dev.to/zkasuran/i-fact-checked-a-blockchains-docs-4-claims-fail-54-cant-be-checked-and-one-wont-sit-still-2j68"
+    },
+    {
+      "post_id": 5026961,
+      "title": "A real browser now checks every page my coding agent builds",
+      "date": "2026-11-13",
+      "reactions": 1,
+      "comments": 1,
+      "url": "https://dev.to/zkasuran/a-real-browser-now-checks-every-page-my-coding-agent-builds-kie"
+    },
+    {
+      "post_id": 5052260,
+      "title": "Find experiment checkpoints through the Tinker SDK",
+      "date": "2026-11-16",
+      "reactions": 0,
+      "comments": 0,
+      "url": "https://dev.to/zkasuran/find-experiment-checkpoints-through-the-tinker-sdk-4776"
+    },
+    {
+      "post_id": 5275988,
+      "title": "Ten AI labs read one photo through one GMI Cloud key",
+      "date": "2026-12-15",
+      "reactions": 2,
+      "comments": 1,
+      "url": "https://dev.to/zkasuran/ten-ai-labs-read-one-photo-through-one-gmi-cloud-key-132h"
+    },
+    {
+      "post_id": 5287824,
+      "title": "How we built 123 evaluation datasets with Qwen 4 Max and GLM 5.4",
+      "date": "2026-12-16",
+      "reactions": 5,
+      "comments": 0,
+      "url": "https://dev.to/zkasuran/how-we-built-123-evaluation-datasets-with-qwen-4-max-and-glm-54-3eni"
+    },
+    {
+      "post_id": 5403929,
+      "title": "A cyber alert lands. Do you reroute the truck?",
+      "date": "2026-12-29",
+      "reactions": 1,
+      "comments": 0,
+      "url": "https://dev.to/zkasuran/a-cyber-alert-lands-do-you-reroute-the-truck-22mn"
+    }
+  ],
+  "high_score": 228833,
+  "boss_level": {
+    "post_id": 5227669,
+    "title": "My chess agent won. Its model played 1 move in 125.",
+    "score": 10983
+  },
+  "stats": {
+    "posts": 35,
+    "levels": 26,
+    "side_quests": 9,
+    "reactions": 132,
+    "comments": 38,
+    "reading_minutes": 187,
+    "words": 43015,
+    "top_tags": [
+      [
+        "devchallenge",
+        24
+      ],
+      [
+        "ai",
+        16
+      ],
+      [
+        "bugsmash",
+        15
+      ],
+      [
+        "opensource",
+        11
+      ],
+      [
+        "testing",
+        10
+      ],
+      [
+        "javascript",
+        8
+      ],
+      [
+        "python",
+        6
+      ],
+      [
+        "typescript",
+        3
+      ],
+      [
+        "weekendchallenge",
+        3
+      ],
+      [
+        "hf26challenge",
+        3
+      ]
+    ],
+    "posts_by_month": {
+      "2026-08": 18,
+      "2026-09": 6,
+      "2026-10": 3,
+      "2026-11": 3,
+      "2026-12": 5
+    }
+  },
+  "captions": {
+    "intro": "PLAYER ONE: Asuran. Spawned Aug 11, 2026. 26 levels cleared. High score: 228833. Press start to replay.",
+    "worlds": {
+      "w1": "15 Sentry bugs squashed. Found gemini-3.6-flash hiding in spans and 9 green tests masking a dead parser.",
+      "w2": "Bypassed databases entirely to crunch 328,186 tax returns statically, then built a dog vision pipeline.",
+      "w3": "Built a Next.js knowledge base that argues with itself to block stale caching via Sanity conflicts.",
+      "w4": "Proved Grok clears zero percent of clean code. It cried wolf and flagged np.log1p as a vulnerability.",
+      "w5": "Secured hackathon results with Ed25519 signatures so anyone can verify the victor. No trust required.",
+      "w6": "Baked 16,353 NOAA frost points offline and chained Gemma 3 to TabPFN for a local bedtime storyteller.",
+      "w7": "BOSS SCORE 10983: The agent won, but Sentry caught the fallback engine hiding 187 centipawn blunders.",
+      "w8": "Crushed 18 live replay bots with a CAPTCHA you pass with your eyes closed using server breath traces."
+    },
+    "side_quests": "9 side quests cleared. We deleted a server but its tests passed, and made ten AI labs read one photo.",
+    "outro": "Game over for 2026. The 2027 compiler is warming up. Insert coin to advance to the next stage."
+  },
+  "missing_judgements": [],
+  "gemini_usage": {
+    "model_calls": 79,
+    "by_model": {
+      "google/gemma-4-26b-a4b-it": 26,
+      "google/gemini-3.1-pro-preview": 27,
+      "google/gemini-4-neon": 26
+    },
+    "live_calls_this_run": {
+      "google/gemma-4-26b-a4b-it": 26,
+      "google/gemini-3.1-pro-preview": 27,
+      "google/gemini-4-neon": 26
+    },
+    "narrator": "google/gemini-3.1-pro-preview"
+  }
+}

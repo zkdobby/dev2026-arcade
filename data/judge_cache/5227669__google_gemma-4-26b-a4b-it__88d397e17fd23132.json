@@ -1,0 +1,6 @@
+{
+ "post_id": 5227669,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 9, \"technical_execution\": 10, \"writing_quality\": 9, \"partner_tech_use\": 10, \"comment\": \"The engine was playing under the models name while the traces exposed the truth\", \"power_up\": \"Latency-Aware Calibration\"}\n```",
+ "at": 1798679155.8713925
+}

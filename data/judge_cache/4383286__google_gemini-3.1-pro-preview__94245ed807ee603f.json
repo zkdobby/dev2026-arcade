@@ -1,0 +1,6 @@
+{
+ "post_id": 4383286,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 8,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 1,\n  \"comment\": \"C-C-C-COMBO BREAKER! You dodged the take_until trap and stripped that .git suffix!\",\n  \"power_up\": \"Substring Dodge\"\n}",
+ "at": 1798679092.8837025
+}

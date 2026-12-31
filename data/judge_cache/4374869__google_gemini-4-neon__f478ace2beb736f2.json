@@ -1,0 +1,6 @@
+{
+ "post_id": 4374869,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 8, \"technical_execution\": 8, \"writing_quality\": 9, \"partner_tech_use\": 9, \"comment\": \"KO! bounded_repr cuts 800-route FastAPI local capture 38x and saves the event loop!\", \"power_up\": \"Bounded Incremental Repr\"}",
+ "at": 1798679080.718744
+}

@@ -1,0 +1,6 @@
+{
+ "post_id": 4397435,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 8,\n  \"technical_execution\": 9,\n  \"writing_quality\": 9,\n  \"partner_tech_use\": 9,\n  \"comment\": \"Multimodal JSON parsing gives this dog reader a flawless pedigree!\",\n  \"power_up\": \"Structured Multimodal Analysis\"\n}",
+ "at": 1798679120.9775336
+}

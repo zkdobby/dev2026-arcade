@@ -1,0 +1,215 @@
+{
+  "title": "INSERT COIN: Asuran's 2026 on DEV",
+  "files": {
+    "assets/art/title.png": {
+      "model": "gemini-3-pro-image",
+      "prompt": "A glowing arcade cabinet in a dark room, the screen casting colorful glow, confetti of pixels floating in the air. Style: 16-bit pixel art, dark navy background (#0a0f1f), neon accents in DEV indigo (#3b49df) and arcade magenta/cyan, crisp pixels, no text, no logos, no words",
+      "request_id": "b8655104-8e57-4f51-a678-d28f260761b7",
+      "status": "success",
+      "attempts": 1,
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_b8655104-8e57-4f51-a678-d28f260761b7_39b5b832-f619-418a-968a-aa46f9110fa7.png",
+      "aspect_ratio": "16:9",
+      "image_size": "4K",
+      "check": {
+        "width": 5504,
+        "height": 3072,
+        "bytes": 15713334
+      },
+      "preview_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_b8655104-8e57-4f51-a678-d28f260761b7_a2523a76-81e1-45dd-a3dc-e52fe969e42a.png"
+    },
+    "assets/art/finale_2027.png": {
+      "model": "gemini-3-pro-image",
+      "prompt": "A giant pixel door swinging open onto a bright glowing horizon, a next-level, new-world vibe. Style: 16-bit pixel art, dark navy background (#0a0f1f), neon accents in DEV indigo (#3b49df) and arcade magenta/cyan, crisp pixels, no text, no logos, no words",
+      "request_id": "5b116c54-ad32-48dd-8f23-886e944828be",
+      "status": "success",
+      "attempts": 1,
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_5b116c54-ad32-48dd-8f23-886e944828be_01e9f5b8-fea9-4d04-ab21-c98be28898f1.png",
+      "aspect_ratio": "16:9",
+      "image_size": "4K",
+      "check": {
+        "width": 5504,
+        "height": 3072,
+        "bytes": 15345403
+      },
+      "preview_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_5b116c54-ad32-48dd-8f23-886e944828be_9bdc5f32-6ff1-4621-aa2c-1d5306f3c2f4.png"
+    },
+    "assets/veo/outro.mp4": {
+      "model": "veo-3.1-generate-001",
+      "prompt": "The arcade screen shows pixel fireworks fading as a giant pixel door opens to a bright horizon; the camera pushes through the door into light. Chiptune victory fanfare, crowd-like 8-bit cheers.",
+      "request_id": "12714289-1d8d-4258-ad0c-4d6dabcc2669",
+      "status": "success",
+      "attempts": 1,
+      "resolution": "1080p",
+      "first_frame": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_5b116c54-ad32-48dd-8f23-886e944828be_9bdc5f32-6ff1-4621-aa2c-1d5306f3c2f4.png",
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/12714289-1d8d-4258-ad0c-4d6dabcc2669.mp4",
+      "check": {
+        "bytes": 14062049,
+        "duration_s": 8.0,
+        "width": 1920,
+        "height": 1080,
+        "has_audio": true
+      }
+    },
+    "assets/veo/intro.mp4": {
+      "model": "veo-3.1-generate-001",
+      "prompt": "Cinematic slow dolly-in on a retro arcade cabinet in a dark room. The CRT screen flickers on with pixel-art fireworks and a big glowing number 2026 made of pixels. Coin drops into slot with a satisfying clink, 8-bit power-on jingle, ambient room hum.",
+      "request_id": "bdda753f-8a08-44c8-8028-3dbdcef5513e",
+      "status": "success",
+      "attempts": 1,
+      "resolution": "1080p",
+      "first_frame": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_b8655104-8e57-4f51-a678-d28f260761b7_a2523a76-81e1-45dd-a3dc-e52fe969e42a.png",
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/bdda753f-8a08-44c8-8028-3dbdcef5513e.mp4",
+      "check": {
+        "bytes": 7678920,
+        "duration_s": 8.0,
+        "width": 1920,
+        "height": 1080,
+        "has_audio": true
+      }
+    },
+    "assets/art/w_weekend.png": {
+      "model": "gemini-3-pro-image",
+      "prompt": "A cozy weekend workshop, a dog napping on a rug, a laptop telling a bedtime story to a sleeping child silhouette in a small bed, stars visible through the window. Style: 16-bit pixel art, dark navy background (#0a0f1f), neon accents in DEV indigo (#3b49df) and arcade magenta/cyan, crisp pixels, no text, no logos, no words",
+      "request_id": "f28b2628-98ce-4f11-9fee-03fbcc2399f1",
+      "status": "success",
+      "attempts": 1,
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_f28b2628-98ce-4f11-9fee-03fbcc2399f1_6ab3b3a2-d22a-4528-91c9-7e714a725362.png",
+      "aspect_ratio": "16:9",
+      "image_size": "4K",
+      "check": {
+        "width": 5504,
+        "height": 3072,
+        "bytes": 14082150
+      },
+      "preview_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_f28b2628-98ce-4f11-9fee-03fbcc2399f1_eef2a762-38c7-4432-b894-6fd7c40bd55f.png"
+    },
+    "assets/art/w_bugswamp.png": {
+      "model": "gemini-3-pro-image",
+      "prompt": "A swamp full of pixel bugs being caught by a tiny debugging robot with a net, fifteen captured bugs in glowing jars. Style: 16-bit pixel art, dark navy background (#0a0f1f), neon accents in DEV indigo (#3b49df) and arcade magenta/cyan, crisp pixels, no text, no logos, no words",
+      "request_id": "f0a810eb-5064-4a36-934e-97dcbfde8daa",
+      "status": "success",
+      "attempts": 1,
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_f0a810eb-5064-4a36-934e-97dcbfde8daa_2ae013ec-1a98-4869-a00f-5cc3d6262550.png",
+      "aspect_ratio": "16:9",
+      "image_size": "4K",
+      "check": {
+        "width": 5504,
+        "height": 3072,
+        "bytes": 14755297
+      },
+      "preview_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_f0a810eb-5064-4a36-934e-97dcbfde8daa_e52b53c4-6212-4882-92f8-4fd13af367aa.png"
+    },
+    "assets/art/w_sanity.png": {
+      "model": "gemini-3-pro-image",
+      "prompt": "A library of floating documents arguing with each other, empty speech bubbles without text between them. Style: 16-bit pixel art, dark navy background (#0a0f1f), neon accents in DEV indigo (#3b49df) and arcade magenta/cyan, crisp pixels, no text, no logos, no words",
+      "request_id": "24f43b82-2d6c-4c4c-ac13-b63ce0c64f38",
+      "status": "success",
+      "attempts": 1,
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_24f43b82-2d6c-4c4c-ac13-b63ce0c64f38_ebebbeb3-bbc0-47ef-bf90-4991c9d3d043.png",
+      "aspect_ratio": "16:9",
+      "image_size": "4K",
+      "check": {
+        "width": 5504,
+        "height": 3072,
+        "bytes": 14533431
+      },
+      "preview_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_24f43b82-2d6c-4c4c-ac13-b63ce0c64f38_2069721b-bd55-43f0-b5c8-933972189740.png"
+    },
+    "assets/art/w_kaggle.png": {
+      "model": "gemini-3-pro-image",
+      "prompt": "A courtroom where code snippets stand on the witness stand and are judged by a robot judge, a wolf crying in the corner. Style: 16-bit pixel art, dark navy background (#0a0f1f), neon accents in DEV indigo (#3b49df) and arcade magenta/cyan, crisp pixels, no text, no logos, no words",
+      "request_id": "804ecd5f-15a0-4260-981a-cfc736e5e09e",
+      "status": "success",
+      "attempts": 1,
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_804ecd5f-15a0-4260-981a-cfc736e5e09e_f1945c49-23c0-45f8-b758-059e1848ab6d.png",
+      "aspect_ratio": "16:9",
+      "image_size": "4K",
+      "check": {
+        "width": 5504,
+        "height": 3072,
+        "bytes": 14032799
+      },
+      "preview_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_804ecd5f-15a0-4260-981a-cfc736e5e09e_0caff496-e4e2-4012-ab86-e9638021c89c.png"
+    },
+    "assets/art/w_presage.png": {
+      "model": "gemini-3-pro-image",
+      "prompt": "A calm scene with no people: gentle breathing waves of light, a padlock shaped like a closed eye, soft glow. Style: 16-bit pixel art, dark navy background (#0a0f1f), neon accents in DEV indigo (#3b49df) and arcade magenta/cyan, crisp pixels, no text, no logos, no words",
+      "request_id": "8dd4c452-962b-41b8-a694-51ea9a91419f",
+      "status": "success",
+      "attempts": 1,
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_8dd4c452-962b-41b8-a694-51ea9a91419f_b82ec66d-09f0-4d54-865c-2cc1dbfad90e.png",
+      "preview_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_8dd4c452-962b-41b8-a694-51ea9a91419f_013f1862-6a4e-4e67-8f3c-bedbf9b3b284.png",
+      "aspect_ratio": "16:9",
+      "image_size": "4K",
+      "check": {
+        "width": 5504,
+        "height": 3072,
+        "bytes": 13808487
+      }
+    },
+    "assets/art/w_chess.png": {
+      "model": "gemini-3-pro-image",
+      "prompt": "A chessboard where a small robot agent checkmates a glitching, pixel-corrupted AI opponent. Style: 16-bit pixel art, dark navy background (#0a0f1f), neon accents in DEV indigo (#3b49df) and arcade magenta/cyan, crisp pixels, no text, no logos, no words",
+      "request_id": "e7028632-74da-48f0-ac7f-05e03a880a5f",
+      "status": "success",
+      "attempts": 1,
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_e7028632-74da-48f0-ac7f-05e03a880a5f_ab402800-bd19-4f3d-a348-ca109dad1cd1.png",
+      "preview_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_e7028632-74da-48f0-ac7f-05e03a880a5f_a7eab460-7619-4002-8ace-8d9b2f994c0b.png",
+      "aspect_ratio": "16:9",
+      "image_size": "4K",
+      "check": {
+        "width": 5504,
+        "height": 3072,
+        "bytes": 14469657
+      }
+    },
+    "assets/art/w_gemma.png": {
+      "model": "gemini-3-pro-image",
+      "prompt": "A frosty garden with small seedlings sprouting from snow, a street parking sign post, a small glowing gem in the center. Style: 16-bit pixel art, dark navy background (#0a0f1f), neon accents in DEV indigo (#3b49df) and arcade magenta/cyan, crisp pixels, no text, no logos, no words",
+      "request_id": "fbabdcdc-cb3f-4243-b080-84af6cc5f935",
+      "status": "success",
+      "attempts": 1,
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_fbabdcdc-cb3f-4243-b080-84af6cc5f935_6b88e0a3-6b8b-4ae6-89c6-02ebb815d21d.png",
+      "preview_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_fbabdcdc-cb3f-4243-b080-84af6cc5f935_fc421856-984d-4b9c-82b6-f4bd6d44999d.png",
+      "aspect_ratio": "16:9",
+      "image_size": "4K",
+      "check": {
+        "width": 5504,
+        "height": 3072,
+        "bytes": 13322276
+      }
+    },
+    "assets/art/w_dogfood.png": {
+      "model": "gemini-3-pro-image",
+      "prompt": "A hackathon trophy with a cryptographic wax seal, surrounded by a chain of glowing verified blocks with check marks. Style: 16-bit pixel art, dark navy background (#0a0f1f), neon accents in DEV indigo (#3b49df) and arcade magenta/cyan, crisp pixels, no text, no logos, no words",
+      "request_id": "504cfc47-7a6d-47a5-940d-32c3608b935b",
+      "status": "success",
+      "attempts": 1,
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_504cfc47-7a6d-47a5-940d-32c3608b935b_6fc40bd4-740c-4f7d-a713-9fcaad9fc43c.png",
+      "preview_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_504cfc47-7a6d-47a5-940d-32c3608b935b_01e807c1-7b33-4e60-b654-7e936e1ad80b.png",
+      "aspect_ratio": "16:9",
+      "image_size": "4K",
+      "check": {
+        "width": 5504,
+        "height": 3072,
+        "bytes": 15464823
+      }
+    },
+    "assets/art/sidequests.png": {
+      "model": "gemini-3-pro-image",
+      "prompt": "A top-down fantasy world map with many small winding side paths, treasure chests scattered along them. Style: 16-bit pixel art, dark navy background (#0a0f1f), neon accents in DEV indigo (#3b49df) and arcade magenta/cyan, crisp pixels, no text, no logos, no words",
+      "request_id": "62bd4ef7-e44b-4989-ab81-b6e6d848feed",
+      "status": "success",
+      "attempts": 1,
+      "source_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_62bd4ef7-e44b-4989-ab81-b6e6d848feed_2605357f-0c56-499a-859d-de38ba79dbf3.png",
+      "preview_url": "https://storage.googleapis.com/gmi-video-assests-prod/user-assets/5e230f0f-46ef-434a-b73d-3403667440d6/694bde97-e54f-434d-bc4f-6c47131f8a13/gmi-videogen/generated/google_ai_studio_62bd4ef7-e44b-4989-ab81-b6e6d848feed_0ef3ca1e-7821-4294-af95-813e2b227fc7.png",
+      "aspect_ratio": "16:9",
+      "image_size": "4K",
+      "check": {
+        "width": 5504,
+        "height": 3072,
+        "bytes": 15279900
+      }
+    }
+  }
+}

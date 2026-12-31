@@ -1,0 +1,6 @@
+{
+ "post_id": 4395483,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 8, \"technical_execution\": 10, \"writing_quality\": 9, \"partner_tech_use\": 10, \"comment\": \"Double dip eliminated with a single source of truth\", \"power_up\": \"Single Source Truth\"}\n```",
+ "at": 1798679092.7876368
+}

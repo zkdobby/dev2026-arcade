@@ -1,0 +1,6 @@
+{
+ "post_id": 4754043,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 10, \"technical_execution\": 9, \"writing_quality\": 9, \"partner_tech_use\": 10, \"comment\": \"The log1p exception exposes the gap between pattern matching and true reasoning\", \"power_up\": \"Adversarial Pair Benchmarking\"}\n```",
+ "at": 1798679129.5713258
+}

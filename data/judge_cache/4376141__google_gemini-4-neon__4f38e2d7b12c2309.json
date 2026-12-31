@@ -1,0 +1,6 @@
+{
+ "post_id": 4376141,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 6, \"technical_execution\": 7, \"writing_quality\": 8, \"partner_tech_use\": 8, \"comment\": \"THREAD SAVED! capture_internal_exceptions keeps sentry-python's Batcher alive!\", \"power_up\": \"Flush Loop Exception Guard\"}",
+ "at": 1798679082.8030927
+}

@@ -1,0 +1,6 @@
+{
+ "post_id": 4728443,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 9, \"technical_execution\": 9, \"writing_quality\": 9, \"partner_tech_use\": 10, \"comment\": \"Still True crushes hallucinations with structured conflict detection\", \"power_up\": \"Structure Driven Retrieval\"}\n```",
+ "at": 1798679116.9174807
+}

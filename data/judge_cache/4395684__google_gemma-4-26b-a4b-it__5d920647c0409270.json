@@ -1,0 +1,6 @@
+{
+ "post_id": 4395684,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 8, \"technical_execution\": 10, \"writing_quality\": 9, \"partner_tech_use\": 10, \"comment\": \"The reasoning tokens are no longer missing from the Gemini trace\", \"power_up\": \"Metadata Extraction\"}\n```",
+ "at": 1798679095.310564
+}

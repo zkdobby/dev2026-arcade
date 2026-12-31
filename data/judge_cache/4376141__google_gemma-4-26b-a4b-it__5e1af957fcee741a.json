@@ -1,0 +1,6 @@
+{
+ "post_id": 4376141,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 7, \"technical_execution\": 10, \"writing_quality\": 9, \"partner_tech_use\": 10, \"comment\": \"The silent killer is defeated by a single internal exception guard\", \"power_up\": \"Exception Guarding\"}\n```",
+ "at": 1798679068.2209406
+}

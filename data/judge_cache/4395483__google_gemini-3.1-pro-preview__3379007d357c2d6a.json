@@ -1,0 +1,6 @@
+{
+ "post_id": 4395483,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 8,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 10,\n  \"comment\": \"You stopped the controlLight double dip by tracing that sneaky GenAI getter!\",\n  \"power_up\": \"Stream Chunk Deduplication\"\n}",
+ "at": 1798679106.4401672
+}

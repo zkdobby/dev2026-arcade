@@ -1,0 +1,6 @@
+{
+ "post_id": 4369091,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 9, \"technical_execution\": 8, \"writing_quality\": 10, \"partner_tech_use\": 2, \"comment\": \"A massive win turns into a total wipeout because of a single environment variable\", \"power_up\": \"Invariant Verification\"}\n```",
+ "at": 1798679035.40577
+}

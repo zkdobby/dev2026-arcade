@@ -1,0 +1,6 @@
+{
+ "post_id": 4371275,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 7, \"technical_execution\": 8, \"writing_quality\": 8, \"partner_tech_use\": 8, \"comment\": \"Silent empty spans knocked out! Custom LangGraph state lands in gen_ai.invoke_agent!\", \"power_up\": \"Custom State Serialization\"}",
+ "at": 1798679066.8829248
+}

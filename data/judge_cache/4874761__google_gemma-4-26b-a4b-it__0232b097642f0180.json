@@ -1,0 +1,6 @@
+{
+ "post_id": 4874761,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 9, \"technical_execution\": 10, \"writing_quality\": 10, \"partner_tech_use\": 9, \"comment\": \"The parser beats the hallucination in this masterclass of local vision architecture\", \"power_up\": \"Deterministic Guardrails\"}\n```",
+ "at": 1798679154.2428117
+}

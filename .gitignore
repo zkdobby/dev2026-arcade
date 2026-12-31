@@ -1,0 +1,7 @@
+node_modules/
+render/node_modules
+out/main_silent.mp4
+out/main_audio.wav
+out/stills/
+.env
+assets/art/*.png

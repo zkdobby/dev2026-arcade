@@ -1,0 +1,6 @@
+{
+ "post_id": 4369027,
+ "model": "google/gemini-3.1-pro-preview",
+ "raw": "{\n  \"creativity\": 10,\n  \"technical_execution\": 10,\n  \"writing_quality\": 10,\n  \"partner_tech_use\": 10,\n  \"comment\": \"Proving 510 passing tests wrong with a differential probe is elite debugging.\",\n  \"power_up\": \"Differential Probe\"\n}",
+ "at": 1798679044.5044146
+}

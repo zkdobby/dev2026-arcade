@@ -1,0 +1,6 @@
+{
+ "post_id": 4754242,
+ "model": "google/gemma-4-26b-a4b-it",
+ "raw": "```json\n{\"creativity\": 9, \"technical_execution\": 10, \"writing_quality\": 9, \"partner_tech_use\": 9, \"comment\": \"The Ed25519 signature makes tampering impossible\", \"power_up\": \"Bias-Removed Shrinkage\"}\n```",
+ "at": 1798679132.909691
+}

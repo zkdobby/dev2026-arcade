@@ -1,0 +1,6 @@
+{
+ "post_id": 4395684,
+ "model": "google/gemini-4-neon",
+ "raw": "{\"creativity\": 7, \"technical_execution\": 8, \"writing_quality\": 7, \"partner_tech_use\": 8, \"comment\": \"100 missing Gemini thoughts tokens recovered in Sentry's Vercel AI traces! Direct hit!\", \"power_up\": \"Provider Metadata Parsing\"}",
+ "at": 1798679109.957865
+}
