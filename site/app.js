@@ -1,4 +1,4 @@
-/* INSERT COIN: Asuran's 2026 on DEV — dependency-free, hash-routed arcade archive. */
+/* INSERT COIN: Asuran's 2026 on DEV. A dependency-free, hash-routed arcade archive. */
 (() => {
   "use strict";
 
@@ -190,7 +190,7 @@
   function judgeTable(level) {
     const judges = DATA.judges.filter((j) => level.scores[j]);
     return el("table", { class: "judges" },
-      el("caption", {}, "JUDGE SCORES (1–10)"),
+      el("caption", {}, "JUDGE SCORES (1 TO 10)"),
       el("thead", {}, el("tr", {}, el("th", { scope: "col" }, el("span", { class: "sr-only" }, "Criterion")),
         judges.map((j) => el("th", { scope: "col", title: j }, shortJudge(j))))),
       el("tbody", {}, CRITERIA.map(([key, label]) =>
@@ -226,7 +226,7 @@
       el("span", { class: "powerup" }, starIcon(), el("span", {}, "POWER-UP: ", level.power_up)),
       el("blockquote", { class: "quote" },
         el("p", {}, `“${level.comment}”`),
-        quoteBy ? el("footer", {}, `— ${quoteBy}`) : null),
+        quoteBy ? el("footer", {}, `JUDGE: ${quoteBy}`) : null),
       judgeTable(level),
       el("details", { class: "all-comments" },
         el("summary", {}, "ALL JUDGE COMMENTS"),
