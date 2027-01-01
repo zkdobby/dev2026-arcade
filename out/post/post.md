@@ -17,7 +17,7 @@ I wanted the archive to answer a question I couldn't answer myself: which of my 
 
 ## Demo
 
-Here is the 2 minute 26 second video. Turn the sound on: the chiptune and every blip are synced to the screen.
+The 2 minute 26 second video below plays muted on DEV. [Open it with sound](https://dev2026-arcade.vercel.app/insert-coin.mp4): the chiptune and every blip are synced to the screen.
 
 <video src="https://dev2026-arcade.vercel.app/insert-coin.mp4" controls poster="https://dev-to-uploads.s3.us-east-2.amazonaws.com/uploads/articles/o7c09sj89jp3p2z1bm20.png"></video>
 
