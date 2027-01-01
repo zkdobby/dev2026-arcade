@@ -4,4 +4,16 @@ out/main_silent.mp4
 out/main_audio.wav
 out/stills/
 .env
+.env.*
+!.env.example
 assets/art/*.png
+*.pem
+*.key
+.DS_Store
+.vercel/
+.wrangler/
+.venv/
+venv/
+__pycache__/
+*.log
+.hq/

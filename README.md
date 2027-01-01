@@ -1,10 +1,14 @@
 # INSERT COIN: Asuran's 2026 on DEV
 
-My 2026 on DEV, archived as an 8-bit arcade game. Every DEV challenge entry I published is a **level**, grouped into **worlds** by partner challenge (Sentry Bug Smash, Sanity, Kaggle, Hugging Face x Gemma, Presage, ...). A panel of three Google AI judges scores every level. Posts outside challenges are **side quests**.
+My 2026 on DEV, archived as an 8-bit arcade game. Every DEV challenge entry I published is a **level**, grouped into **worlds** by partner challenge (Sentry Bug Smash, Sanity, Kaggle, Hugging Face x Gemma, Presage and others). A panel of three Google AI judges scores every level. Posts outside challenges are **side quests**.
 
 Entry for the [DEV New Year Challenge: Build Your 2026 Archive](https://dev.to/challenges/new-year-2026-12-30), prize category **Best Use of Google AI**.
 
-- `out/asuran-2026-insert-coin.mp4`: the 2:26 video
+Live archive: https://dev2026-arcade.vercel.app (arrow keys and Enter work on the world map)
+
+Video, 2:26 with sound: https://dev2026-arcade.vercel.app/insert-coin.mp4
+
+- `out/asuran-2026-insert-coin.mp4`: the 2:26 video (also served from `site/insert-coin.mp4`)
 - `site/`: the explorable archive (static, no dependencies; serve with any static host)
 
 ## Where Google AI is used (all through one GMI Cloud key)
